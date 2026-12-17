@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Transcript row time",
+    "description": "Shows each timed Chat process row's local time at its left: thinking, tool calls, context injections, commands, compaction, retries, and terminal notices. The time comes from the row's own recorded event and uses this device's time zone."
+  }
+}

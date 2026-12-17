@@ -1,0 +1,5 @@
+# Bundle patch: mount the empty Host half; the Client half registers the
+# inline row clock and the session-scoped timestamp source.
+- insert:
+    - id: dsh-row-time
+      name: dsh-row-time
