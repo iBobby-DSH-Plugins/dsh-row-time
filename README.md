@@ -8,13 +8,13 @@
 
 ## 安装
 
-在插件管理中把本地插件指向本目录，或使用 DSH CLI：
+在插件管理器中添加 GitHub 仓库 `https://github.com/iBobby-DSH-Plugins/dsh-row-time`，或使用 DSH CLI：
 
 ```sh
-dsh plugin --profile desktop add "link:/absolute/path/to/dsh-row-time"
+dsh plugin --profile desktop add "git+https://github.com/iBobby-DSH-Plugins/dsh-row-time.git"
 ```
 
-Web profile 使用 `--profile web`。安装或更新后重启目标 Host 并刷新客户端。移除使用 `dsh plugin --profile desktop remove dsh-row-time`。安装的是随源码交付的 `lib/`，不需要本地构建。
+Web profile 使用 `--profile web`。安装或更新后重启目标 Host 并刷新客户端。移除使用 `dsh plugin --profile desktop remove dsh-row-time`。安装的是随源码交付的 `lib/`，不需要本地构建。本地开发检出可把安装源换成 `link:/absolute/path/to/dsh-row-time`。
 
 ## 显示内容
 

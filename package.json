@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "description": "Local timestamps beside thinking, tool-call, context-injection, and other timed Chat rows",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iBobby-DSH-Plugins/dsh-row-time.git"
+  },
+  "homepage": "https://github.com/iBobby-DSH-Plugins/dsh-row-time",
+  "bugs": {
+    "url": "https://github.com/iBobby-DSH-Plugins/dsh-row-time/issues"
+  },
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
