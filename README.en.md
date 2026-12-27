@@ -6,7 +6,7 @@ See when reasoning, tool calls and compactions happened in your local time zone.
 
 ![Local time on the right of a compaction row](https://raw.githubusercontent.com/iBobby-DSH-Plugins/dsh-row-time/main/docs/images/event-time.webp)
 
-Verified isolated Web loading on DSH 0.3.0-rc.4 and rendering on rc.2 Web. Desktop testing is pending.
+Verified isolated Web loading on DSH 0.4.0-rc.1. Desktop testing is pending.
 
 Plugin Node.js range `>=22.18`
 

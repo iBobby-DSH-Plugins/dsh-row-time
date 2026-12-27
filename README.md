@@ -6,7 +6,7 @@
 
 ![压缩记录右侧的本地时间](https://raw.githubusercontent.com/iBobby-DSH-Plugins/dsh-row-time/main/docs/images/event-time.webp)
 
-DSH 0.3.0-rc.4 已验证隔离 Web 加载，rc.2 已验证 Web 显示。尚未在 Desktop 实测。
+DSH 0.4.0-rc.1 已验证隔离 Web 加载。尚未在 Desktop 实测。
 
 插件声明的 Node.js 版本范围 `>=22.18`
 
